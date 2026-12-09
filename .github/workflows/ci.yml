@@ -1,0 +1,25 @@
+
+name: Portfolio CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check portfolio files
+        run: |
+          test -f docs/index.html
+          test -f docs/style.css
+          grep -q "style.css" docs/index.html
+          echo "Portfolio files validated successfully."
