@@ -1,17 +1,12 @@
-
 const express = require("express");
 
 const app = express();
 const PORT = 3000;
 
-let visits = 0;
-
-app.get("/visitor-count", (req, res) => {
-  visits++;
-
+app.get("/", (req, res) => {
   res.json({
-    message: "Visitor counter API is working!",
-    visits: visits
+    message: "Visitor counter backend is working!",
+    visits: 1
   });
 });
 
