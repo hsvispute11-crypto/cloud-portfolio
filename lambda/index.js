@@ -1,5 +1,9 @@
 
+let visits = 0;
+
 exports.handler = async () => {
+  visits++;
+
   return {
     statusCode: 200,
     headers: {
@@ -8,7 +12,8 @@ exports.handler = async () => {
     },
     body: JSON.stringify({
       message: "Visitor counter backend is working!",
-      visits: 1
+      visits: visits
     })
   };
 };
+
