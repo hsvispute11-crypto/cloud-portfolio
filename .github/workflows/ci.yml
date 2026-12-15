@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Check portfolio files
         run: |
@@ -23,7 +23,7 @@ jobs:
           test -f docs/style.css
           grep -q "style.css" docs/index.html
           echo "Portfolio files validated successfully."
-          
+
           test -f lambda/index.js
           test -f lambda/server.js
           test -f lambda/package.json
