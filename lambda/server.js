@@ -1,24 +1,24 @@
-
 const express = require("express");
-const { handler } = require("./index");
+const path = require("path");
 
 const app = express();
 const PORT = 3000;
 
-app.get("/api/visitors", async (req, res) => {
-  try {
-    const result = await handler();
+let visits = 0;
 
-    res
-      .status(result.statusCode)
-      .set(result.headers)
-      .send(result.body);
-  } catch (error) {
-    res.status(500).json({ error: "Server error" });
-  }
+// Serve the portfolio website
+app.use(express.static(path.join(__dirname, "../website")));
+
+// Visitor counter API
+app.get("/api/visitors", (req, res) => {
+    visits++;
+
+    res.json({
+        message: "Visitor counter backend is working!",
+        visits: visits
+    });
 });
 
 app.listen(PORT, () => {
-  console.log(`Server running at http://localhost:${PORT}`);
+    console.log(`Server running at http://localhost:${PORT}`);
 });
-

@@ -55,11 +55,28 @@
             </p>
         </section>
 
+
+        <section>
+                <h2>Visitor Counter</h2>
+                <p>Total Visits: <span id="visits">Loading...</span></p>
+        </section>
     </main>
 
     <footer>
         <p>© 2026 Hitesh | Cloud Portfolio</p>
     </footer>
+
+    <script>
+fetch("http://localhost:3000/api/visitors")
+    .then(response => response.json())
+    .then(data => {
+        document.getElementById("visits").textContent = data.visits;
+    })
+    .catch(error => {
+        document.getElementById("visits").textContent = "Unavailable";
+        console.error(error);
+    });
+</script>
 
 </body>
 </html>
