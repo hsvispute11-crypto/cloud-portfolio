@@ -49,3 +49,22 @@ AWS serverless integration and Terraform infrastructure are still pending.
 ## Repository
 
 https://github.com/hsvispute11-crypto/cloud-portfolio
+
+
+## Infrastructure as Code (Terraform)
+
+This project uses Terraform to define AWS infrastructure.
+
+### Resources defined
+- Amazon S3 bucket for portfolio hosting
+- S3 public access blocking
+- S3 server-side encryption
+- Amazon DynamoDB table for visitor counting
+
+### Validation
+- Terraform formatting check
+- Terraform initialization
+- Terraform configuration validation
+- GitHub Actions CI workflow
+
+Note: Infrastructure is defined as code but has not yet been deployed.
