@@ -28,3 +28,16 @@ jobs:
           test -f lambda/server.js
           test -f lambda/package.json
           echo "Backend files validated successfully."
+
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+
+      - name: Terraform Format Check
+        run: terraform fmt -check -recursive terraform
+
+      - name: Terraform Initialize
+        run: terraform -chdir=terraform init -backend=false
+
+      - name: Terraform Validate
+        run: terraform -chdir=terraform validate
