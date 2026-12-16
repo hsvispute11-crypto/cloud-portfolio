@@ -3,86 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hitesh | Cloud & DevOps</title>
+    <meta name="description" content="Hitesh's portfolio — Cloud Computing, AWS and DevOps projects, skills and learning journey.">
+    <meta name="theme-color" content="#0b1020">
+    <title>Hitesh Vispute | Cloud &amp; DevOps</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <div class="page-shell">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="#home">HV<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
 
-    <header>
-        <h1>Hi, I'm Hitesh</h1>
-        <p>Aspiring Cloud & DevOps Engineer</p>
-    </header>
+        <main>
+            <section class="hero" id="home">
+                <div class="hero-content">
+                    <p class="eyebrow"><span class="status-dot"></span> BUILDING • LEARNING • IMPROVING</p>
+                    <h1>Hi, I'm <span>Hitesh Vispute.</span></h1>
+                    <h2 class="hero-role">Aspiring Cloud &amp; DevOps Engineer</h2>
+                    <p class="hero-copy">I’m building my foundation in cloud technologies, Linux and automation — one practical project at a time.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+                        <a class="button button-secondary" href="#contact">Get in touch</a>
+                    </div>
+                </div>
+                <div class="hero-orbit" aria-hidden="true">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit-core"><span>HV</span><small>CLOUD<br>JOURNEY</small></div>
+                    <span class="orbit-tag tag-aws">AWS</span>
+                    <span class="orbit-tag tag-linux">LINUX</span>
+                    <span class="orbit-tag tag-terraform">IaC</span>
+                </div>
+                <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
+            </section>
 
-    <main>
-        <section>
-            <h2>About Me</h2>
-            <p>
-                I am a BCA graduate learning AWS, Linux,
-                Cloud Computing and DevOps.
-            </p>
-        </section>
+            <section class="content-section about-section" id="about">
+                <div class="section-heading">
+                    <p class="eyebrow">01 / ABOUT</p>
+                    <h2>A little about <span>me.</span></h2>
+                </div>
+                <div class="about-grid">
+                    <p class="about-lead">Curious about how technology works behind the scenes — especially the systems that keep applications running.</p>
+                    <div class="about-detail">
+                        <p>I’m a BCA graduate focused on developing practical skills in Cloud Computing and DevOps. I enjoy learning by building, troubleshooting and documenting real projects.</p>
+                        <p>This portfolio is a work in progress. I’ll keep adding projects and updating it as my skills grow.</p>
+                    </div>
+                </div>
+            </section>
 
-        <section>
-            <h2>My Skills</h2>
-            <ul>
-                <li>Linux</li>
-                <li>AWS</li>
-                <li>Git and GitHub</li>
-                <li>Terraform</li>
-                <li>Docker</li>
-            </ul>
-        </section>
+            <section class="content-section" id="skills">
+                <div class="section-heading">
+                    <p class="eyebrow">02 / TECH STACK</p>
+                    <h2>Tools I'm <span>working with.</span></h2>
+                    <p class="section-intro">My current learning areas and hands-on tools.</p>
+                </div>
+                <div class="skill-grid">
+                    <article class="skill-card"><span class="skill-number">01</span><div><h3>Linux</h3><p>Command line, shell basics and system fundamentals.</p></div></article>
+                    <article class="skill-card"><span class="skill-number">02</span><div><h3>AWS</h3><p>Cloud concepts and core AWS services.</p></div></article>
+                    <article class="skill-card"><span class="skill-number">03</span><div><h3>Git &amp; GitHub</h3><p>Version control, repositories and collaboration.</p></div></article>
+                    <article class="skill-card"><span class="skill-number">04</span><div><h3>Terraform</h3><p>Infrastructure as Code fundamentals.</p></div></article>
+                    <article class="skill-card"><span class="skill-number">05</span><div><h3>Docker</h3><p>Learning container fundamentals and workflows.</p></div></article>
+                    <article class="skill-card skill-card-note"><span class="note-mark">+</span><div><h3>Always learning</h3><p>Adding new tools and skills as I progress.</p></div></article>
+                </div>
+            </section>
 
-        <section>
-            <h2>My Project</h2>
-            <p>
-                Serverless Cloud Portfolio with Automated
-                CI/CD and Infrastructure as Code.
-            </p>
-            <p><strong>Status:</strong> In Progress</p>
-        </section>
+            <section class="content-section projects-section" id="projects">
+                <div class="section-heading">
+                    <p class="eyebrow">03 / SELECTED WORK</p>
+                    <h2>Projects in <span>progress.</span></h2>
+                    <p class="section-intro">Practical work that documents what I'm learning.</p>
+                </div>
+                <article class="project-card">
+                    <div class="project-topline"><span class="project-label">FEATURED PROJECT</span><span class="project-status"><span class="status-dot"></span> IN PROGRESS</span></div>
+                    <div class="project-body">
+                        <div>
+                            <p class="project-index">PROJECT / 001</p>
+                            <h3>Serverless Cloud Portfolio</h3>
+                            <p class="project-description">A personal portfolio project exploring CI/CD automation and Infrastructure as Code, with a planned serverless visitor counter architecture.</p>
+                            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>GitHub Actions</span><span>Terraform</span><span>AWS (planned)</span></div>
+                        </div>
+                        <a class="project-link" href="https://github.com/hsvispute11-crypto/cloud-portfolio" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </section>
 
-            
-        <section>
-            <h2>Contact Me</h2>
-            <p>I'm currently learning Cloud Computing and DevOps.</p>
-            <p>
-                <a class="button"
-                 href="https://github.com/hsvispute11-crypto"
-                   target="_blank" rel="noopener noreferrer">GitHub Profile
-                </a>
-            </p>
-            <p>
-                <a class="button"
-                 href="https://www.linkedin.com/in/hitesh-vispute-56675b230/"
-                   target="_blank" rel="noopener noreferrer">LinkedIn Profile
-                </a>
-            </p>
-        </section>
+            <section class="contact-section" id="contact">
+                <p class="eyebrow">04 / CONTACT</p>
+                <h2>Let's connect<span>.</span></h2>
+                <p class="contact-copy">Have an opportunity, a project idea or just want to talk about technology? Find me here.</p>
+                <div class="contact-actions">
+                    <a class="button button-primary" href="https://www.linkedin.com/in/hitesh-vispute-56675b230/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                    <a class="button button-secondary" href="https://github.com/hsvispute11-crypto" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+            </section>
+        </main>
 
-
-        <section>
-                <h2>Visitor Counter</h2>
-                <p>Total Visits: <span id="visits">Loading...</span></p>
-        </section>
-    </main>
-
-    <footer>
-        <p>© 2026 Hitesh | Cloud Portfolio</p>
-    </footer>
-
-    <script>
-fetch("http://localhost:3000/api/visitors")
-    .then(response => response.json())
-    .then(data => {
-        document.getElementById("visits").textContent = data.visits;
-    })
-    .catch(error => {
-        document.getElementById("visits").textContent = "Unavailable";
-        console.error(error);
-    });
-</script>
-
+        <footer class="footer">
+            <a class="brand" href="#home">HV<span>.</span></a>
+            <p>Designed and built by Hitesh Vispute</p>
+            <p>© 2026 · Keep learning. Keep building.</p>
+        </footer>
+    </div>
 </body>
 </html>
