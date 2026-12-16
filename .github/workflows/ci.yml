@@ -29,6 +29,20 @@ jobs:
           test -f lambda/package.json
           echo "Backend files validated successfully."
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: lambda/package-lock.json
+
+      - name: Install backend dependencies
+        working-directory: lambda
+        run: npm ci
+
+      - name: Run backend tests
+        working-directory: lambda
+        run: npm test
 
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
